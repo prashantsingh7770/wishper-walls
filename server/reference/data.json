@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "u101",
+    "name": "Arjun Kumar",
+    "email": "arjun.kumar@example.com",
+    "password": "$2b$10$Xy9G7rQy12345abcdEfghIjklMnopQrsTuvWxYz", 
+    "createdAt": "2025-07-20T10:15:00Z"
+  },
+  {
+    "_id": "u102",
+    "name": "Divya Ramesh",
+    "email": "divya.ramesh@example.com",
+    "password": "$2b$10$AbCdEf12345GhIjKlMnOpQrStUvWxYzXy9G7rQy",
+    "createdAt": "2025-07-22T14:40:00Z"
+  }
+]

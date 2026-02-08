@@ -1,0 +1,30 @@
+const mongoose = require("mongoose");
+
+const noteSchema = new mongoose.Schema({
+  message: {
+    type: String,
+    required: true,
+    trim: true,
+    maxlength: 500 // optional limit
+  },
+  lat: {
+    type: Number,
+    required: true
+  },
+  lng: {
+    type: Number,
+    required: true
+  },
+  mood: { // optional tag or emoji
+    type: String,
+    enum: ["happy", "sad", "love", "friendship", "mystery"],
+    default: "mystery"
+  },
+  createdAt: {
+    type: Date,
+    default: Date.now,
+    expires: 60 * 60 * 24 // optional: auto-delete after 24h
+  }
+}, { timestamps: true });
+
+module.exports = mongoose.model("Note", noteSchema);
